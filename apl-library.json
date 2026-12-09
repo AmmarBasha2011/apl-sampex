@@ -1,20 +1,20 @@
 {
-  "name": "sampex",
-  "package": "sampex",
-  "version": "1.0.0",
-  "title": "مكتبة sampex — مكتبة sampex للغة APL للغة APL",
-  "description": "مكتبة sampex للغة APL. كلمات عربية للغة APL تلف حزمة sampex.",
-  "entry": "sampex_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sampex"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sampex"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sampex"
+ "name": "sampex",
+ "package": "sampex",
+ "version": "1.0.0",
+ "title": "مكتبة sampex للغة APL",
+ "description": "مكتبة sampex للغة APL. كلمات عربية للغة APL تلف حزمة sampex.",
+ "entry": "sampex_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sampex"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sampex"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sampex"
 }
